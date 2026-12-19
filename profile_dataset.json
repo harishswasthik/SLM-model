@@ -1,0 +1,68 @@
+{
+  "name": "Harieswasthik S",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "date_of_birth": "2007-08-11",
+  "contact": {
+    "mobile": "+91 9865193724",
+    "email": "harishswasthik91@gmail.com",
+    "instagram": "im_swasthik._",
+    "snapchat": "i_swasthik",
+    "linkedin": null,
+    "github": null
+  },
+  "blood_group": "O positive",
+  "education": {
+    "degree": "B.Tech. in Artificial Intelligence and Data Science",
+    "college": "Kathir College of Engineering",
+    "university": "Anna University",
+    "location": "Coimbatore, India",
+    "status": "Currently pursuing",
+    "years": "2024-2028",
+    "score_as_listed": "7.5%"
+  },
+  "skills": [
+    "Python",
+    "C",
+    "Java (Basic)",
+    "HTML, CSS, JavaScript (Basic)",
+    "Machine Learning (Basics)",
+    "Flask (Beginner)",
+    "TensorFlow (Beginner)",
+    "MySQL (Basic)",
+    "MongoDB (Basic)",
+    "Artificial Intelligence (Basics)",
+    "NumPy",
+    "Pandas"
+  ],
+  "project": {
+    "name": "Voice Disorder Detection Using Machine Learning",
+    "description": "Detects voice disorders by analyzing voice recordings and identifying abnormal voice patterns.",
+    "technologies": [
+      "Python",
+      "Machine Learning",
+      "NumPy",
+      "Pandas"
+    ],
+    "contributions": [
+      "Data collection",
+      "Data preprocessing",
+      "Model development",
+      "Testing"
+    ]
+  },
+  "certifications": [
+    "Basics of Prompt Engineering",
+    "Cloud Computing Basics",
+    "Deep Learning with TensorFlow and PyTorch",
+    "Data Warehouse Concepts"
+  ],
+  "hobbies": [
+    "Dancing",
+    "Listening to songs"
+  ],
+  "favorites": {
+    "food": "Biriyani",
+    "drink": "Tea",
+    "fan_of": "Emma Watson"
+  }
+}
